@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- PasswordPro App Colors -->
+    <color name="primary_color">#667eea</color>
+    <color name="secondary_color">#764ba2</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    
+    <!-- Strength Bar Colors -->
+    <color name="strength_weak">#FF6B6B</color>
+    <color name="strength_medium">#FFA726</color>
+    <color name="strength_strong">#66BB6A</color>
+    <color name="strength_very_strong">#4ECDC4</color>
+</resources>
